@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.4](https://github.com/paraspell/cli/compare/paraspell-cli-v1.1.3...paraspell-cli-v1.1.4) (2026-11-30)
+
+
+### Build System
+
+* Update deps 📦 ([8ea6020](https://github.com/paraspell/cli/commit/8ea60204aea7f3e52b3ec428474ea7bebf289b89))
+* Update Node.js to v26 LTS 👨‍💻 ([7ae270d](https://github.com/paraspell/cli/commit/7ae270d7bd76aa47276453d352f08bee890d5127))
+
 ## [1.1.3](https://github.com/paraspell/cli/compare/paraspell-cli-v1.1.2...paraspell-cli-v1.1.3) (2026-10-30)
 
 
