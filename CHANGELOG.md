@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.5](https://github.com/paraspell/cli/compare/paraspell-cli-v1.1.4...paraspell-cli-v1.1.5) (2026-12-29)
+
+
+### Build System
+
+* Update deps 📦 ([a35b47a](https://github.com/paraspell/cli/commit/a35b47a9dece0c2813b9b6388048d2f21cd1e3e1))
+
 ## [1.1.4](https://github.com/paraspell/cli/compare/paraspell-cli-v1.1.3...paraspell-cli-v1.1.4) (2026-11-30)
 
 
